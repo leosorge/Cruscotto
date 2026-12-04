@@ -46,25 +46,18 @@
   "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BG0D0J96:EUR"
 },
 {
-  "bank": "ing",
-  "currency": "EUR",
-  "name": "Invesco Pan European Equity Fund A Acc EUR",
-  "isin": "LU0028118809",
-  "url": "https://www.invesco.com/de/de/financial-products/sicav/invesco-pan-european-equity-fund-a-acc-shares.html"
-},
-{
-  "bank": "ing",
+  "bank": "IG",
   "currency": "EUR",
   "name": "Invesco Euro Equity Fund A Acc EUR",
   "isin": "LU1240328812",
   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_CH/shareclasses/LU1240328812/factsheet?documentType=MR&idType=isin&productType=GPR"
 },
 {
-  "bank": "ing",
+  "bank": "IG",
   "currency": "EUR",
-  "name": "Invesco Global Equity Income Fund A Acc EUR",
-  "isin": "LU2606014152",
-  "url": "https://www.invesco.com/ie/en/financial-products/sicav/invesco-global-equity-income-fund-a-acc-shares.html"
+  "name": "Invesco Pan European Equity Income Fund A Acc EUR",
+  "isin": "LU0267986122",
+  "url": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2INPEEIA.html"
 },
 {
   "name": "Lux Pictet Future Trends",
