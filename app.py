@@ -8,9 +8,10 @@ import streamlit as st
 from quotes import fetch_asset
 from asset_catalog import BANKS, editor_rows, assets_from_rows, save_assets, load_assets_json
 
-st.set_page_config(page_title='Finance · IG / mm / za / ing', page_icon='📊', layout='wide')
+bank_labels = ' / '.join(BANKS)
+st.set_page_config(page_title=f'Finance · {bank_labels}', page_icon='📊', layout='wide')
 st.title('Finance · Cruscotto')
-st.caption('Fondi IG / mm / za / ing · FT e Morningstar per ISIN · Yahoo per i titoli con solo ticker')
+st.caption(f'Fondi {bank_labels} · FT e Morningstar per ISIN · Yahoo per i titoli con solo ticker')
 catalog_path = Path(__file__).with_name('titoli.json')
 assets = json.loads(catalog_path.read_text(encoding='utf-8'))
 asset_pages = {
@@ -43,7 +44,7 @@ def catalog_updated():
     st.session_state['catalog_saved'] = True
 
 
-st.caption(f'Lista di osservazione · IG / mm / za / ing · {len(assets)} titoli')
+st.caption(f'Lista di osservazione · {bank_labels} · {len(assets)} titoli')
 st.info('Quantità convenzionale: 1 per titolo. Il cruscotto confronta prezzi e variazioni; non calcola il valore del patrimonio. Le variazioni dei prezzi non includono cedole o distribuzioni.')
 with st.sidebar:
     st.header('Periodo e filtri')
@@ -173,7 +174,7 @@ else:
             if label == 'Tutti':
                 # Nel grafico complessivo za e IG sono scambiati, con mm al centro;
                 # i nuovi fondi ing seguono il gruppo IG.
-                bank_order = {'za': 0, 'mm': 1, 'IG': 2, 'ing': 3}
+                bank_order = {'za': 0, 'mm': 1, 'IG': 2, 'ing': 3, 'pippe': 4}
                 valid['_bank_order'] = valid['Banca'].map(bank_order)
                 valid = valid.sort_values(['_bank_order', 'Variazione %']).drop(columns='_bank_order')
             else:
@@ -182,7 +183,7 @@ else:
                 fig = px.bar(valid, x='Variazione %', y='Titolo', color='Banca', orientation='h', hover_data=['Fonte', 'Data prezzo'], height=max(400, len(valid)*32))
                 if label == 'Tutti':
                     # Plotly ordina l'asse Y dal basso: l'inversione rende l'ordine
-                    # visivo dall'alto za, mm, IG, ing.
+                    # visivo dall'alto za, mm, IG, ing, pippe.
                     fig.update_yaxes(categoryorder='array', categoryarray=valid['Titolo'].tolist()[::-1])
                 fig.add_vline(x=0)
                 st.plotly_chart(fig, width='stretch', key=f'chart_{label}')

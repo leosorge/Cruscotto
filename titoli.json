@@ -9,14 +9,6 @@
 {
   "bank": "mm",
   "currency": "EUR",
-  "name": "M. Obbligazionario Italia IIPIR LA EUR", 
-  "isin": "IT0005618555",
-  "ticker": "0P0001JWW3.F",
-  "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IT0005618555:EUR"
-},
-{
-  "bank": "mm",
-  "currency": "EUR",
   "name": "MBB Global Leaders LA",
   "isin": "IE00BJYLJ823",
   "ticker": "0P0001HH0V.F",
@@ -168,5 +160,27 @@
     "isin": "LU2002383896",
     "currency": "EUR",
     "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2002383896:EUR"
+  },
+  {
+    "bank": "pippe",
+    "currency": "EUR",
+    "name": "Vanguard FTSE Developed Europe UCITS ETF (EUR)",
+    "isin": "IE00B945VV12",
+    "ticker": "VEUR.MI",
+    "url": "https://www.borsaitaliana.it/borsa/etf/scheda/IE00B945VV12-ETFP.html?lang=it"
+  },
+  {
+    "bank": "pippe",
+    "currency": "EUR",
+    "name": "Invesco Pan European Eq. Income A Cap Eur",
+    "isin": "LU0267986122",
+    "url": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2INPEEIA.html"
+  },
+  {
+    "bank": "pippe",
+    "currency": "EUR",
+    "name": "Anima Selezione Europa, classe A",
+    "isin": "IT0005404717",
+    "url": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/1FADB583251.html"
   }
 ]

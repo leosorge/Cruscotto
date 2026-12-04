@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 import tempfile
 
-BANKS = ('IG', 'mm', 'za', 'ing')
+BANKS = ('IG', 'mm', 'za', 'ing', 'pippe')
 
 
 def load_assets_json(data):
@@ -20,7 +20,7 @@ def load_assets_json(data):
         if not isinstance(asset, dict) or any(not isinstance(v, str) for v in asset.values()):
             raise ValueError(f'Riga {position}: ogni titolo deve contenere campi testuali.')
         if not asset.get('name', '').strip() or asset.get('bank') not in BANKS:
-            raise ValueError(f'Riga {position}: indicare titolo e banca (IG, mm, za o ing).')
+            raise ValueError(f'Riga {position}: indicare titolo e banca ({", ".join(BANKS)}).')
     # Usa gli stessi controlli dell’editor; conserva il formato originale dei backup.
     assets_from_rows(editor_rows(payload), payload)
     return payload
