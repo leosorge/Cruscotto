@@ -1,95 +1,95 @@
 [
-{
-   "bank": "mm",
-   "currency": "EUR",
-   "name": "MBB Global High Yield SA",
-   "isin": "IE0009625199",
-   "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE0009625199:EUR"
-},  
-{
-  "bank": "mm",
-  "currency": "EUR",
-  "name": "MBB Global Leaders LA",
-  "isin": "IE00BJYLJ823",
-  "ticker": "0P0001HH0V.F",
-  "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BJYLJ823:EUR"
+  {
+    "bank": "mm",
+    "currency": "EUR",
+    "name": "MBB Global High Yield SA",
+    "isin": "IE0009625199",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE0009625199:EUR"
   },
   {
-  "bank": "mm",
-  "currency": "EUR",
-  "name": "MBB Mediolanum Global Selection LHA EUR PIC",
-  "isin": "IE00B2NLMV86",
-  "ticker": "",
-  "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B2NLMV86:EUR"
-},
-{
-  "bank": "mm",
-  "currency": "EUR",
-  "name": "MBB MS Global Selection SA EUR PIC",
-  "isin": "IE00B2NLMW93",
-  "ticker": "",
-  "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B2NLMW93:EUR"
-},
- {
-  "bank": "mm",
-  "currency": "EUR",
-  "name": "MBB Innovative Thematic Opp. LA",
-  "isin": "IE00BG0D0J96",
-  "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BG0D0J96:EUR"
-},
-{
-  "bank": "IG",
-  "currency": "EUR",
-  "name": "Invesco Euro Equity Fund A Acc EUR",
-  "isin": "LU1240328812",
-  "url": "https://dng-api.invesco.com/cache/v1/accounts/en_CH/shareclasses/LU1240328812/factsheet?documentType=MR&idType=isin&productType=GPR"
-},
-{
-  "bank": "IG",
-  "currency": "EUR",
-  "name": "Invesco Pan European Equity Income Fund A Acc EUR",
-  "isin": "LU0267986122",
-  "url": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2INPEEIA.html"
-},
-{
-  "name": "Lux Pictet Future Trends",
-  "bank": "IG",
-  "isin": "LU1130035709",
-  "ticker": "0P00014ZKN.F",
-  "currency": "EUR",
-  "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1130035709:EUR"
-},
-{
-  "name": "JPM China A-Share Opportunities A Acc EUR",
-  "bank": "IG",
-  "isin": "LU1255011097",
-  "ticker": "",
-  "currency": "EUR",
-  "url": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FADB416762.html?lang=it"
-},
-{
-  "name": "Pictet Global Megatrend",
-  "bank": "IG",
-  "isin": "LU0391944815",
-  "ticker": "0P0000I3XF.F",
-  "currency": "EUR",
-  "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0391944815:EUR"
-},
-{
-  "name": "MS Global Brands",
-  "bank": "IG",
-  "isin": "LU0119620416",
-  "currency": "USD",
-  "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0119620416:USD"
-},
-{
-  "name": "Lux Im Pictet Asian Equities",
-  "bank": "IG",
-  "isin": "LU0255273566",
-  "ticker": "0P000069HS.F",
-  "currency": "EUR",
-  "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0255273566:EUR"
-},
+    "bank": "mm",
+    "currency": "EUR",
+    "name": "MBB Global Leaders LA",
+    "isin": "IE00BJYLJ823",
+    "ticker": "0P0001HH0V.F",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BJYLJ823:EUR"
+  },
+  {
+    "bank": "mm",
+    "currency": "EUR",
+    "name": "MBB Mediolanum Global Selection LHA EUR PIC",
+    "isin": "IE00B2NLMV86",
+    "ticker": "",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B2NLMV86:EUR"
+  },
+  {
+    "bank": "mm",
+    "currency": "EUR",
+    "name": "MBB MS Global Selection SA EUR PIC",
+    "isin": "IE00B2NLMW93",
+    "ticker": "",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B2NLMW93:EUR"
+  },
+  {
+    "bank": "mm",
+    "currency": "EUR",
+    "name": "MBB Innovative Thematic Opp. LA",
+    "isin": "IE00BG0D0J96",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BG0D0J96:EUR"
+  },
+  {
+    "bank": "IG",
+    "currency": "EUR",
+    "name": "Invesco Euro Equity Fund A Acc EUR",
+    "isin": "LU1240328812",
+    "url": "https://dng-api.invesco.com/cache/v1/accounts/en_CH/shareclasses/LU1240328812/factsheet?documentType=MR&idType=isin&productType=GPR"
+  },
+  {
+    "bank": "IG",
+    "currency": "EUR",
+    "name": "Invesco Pan European Equity Income Fund A Acc EUR",
+    "isin": "LU0267986122",
+    "url": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2INPEEIA.html"
+  },
+  {
+    "name": "Lux Pictet Future Trends",
+    "bank": "IG",
+    "isin": "LU1130035709",
+    "ticker": "0P00014ZKN.F",
+    "currency": "EUR",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1130035709:EUR"
+  },
+  {
+    "name": "JPM China A-Share Opportunities A Acc EUR",
+    "bank": "IG",
+    "isin": "LU1255011097",
+    "ticker": "",
+    "currency": "EUR",
+    "url": "https://www.borsaitaliana.it/borsa/fondi/dettaglio/2FADB416762.html?lang=it"
+  },
+  {
+    "name": "Pictet Global Megatrend",
+    "bank": "IG",
+    "isin": "LU0391944815",
+    "ticker": "0P0000I3XF.F",
+    "currency": "EUR",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0391944815:EUR"
+  },
+  {
+    "name": "MS Global Brands",
+    "bank": "IG",
+    "isin": "LU0119620416",
+    "currency": "USD",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0119620416:USD"
+  },
+  {
+    "name": "Lux Im Pictet Asian Equities",
+    "bank": "IG",
+    "isin": "LU0255273566",
+    "ticker": "0P000069HS.F",
+    "currency": "EUR",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0255273566:EUR"
+  },
   {
     "name": "Lux Im Flexible Glob Equities",
     "bank": "IG",
@@ -153,13 +153,6 @@
     "isin": "IE00B81TMV64",
     "currency": "EUR",
     "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B81TMV64:EUR"
-  },
-  {
-    "name": "AGI CREDIT OPP PLUS",
-    "bank": "za",
-    "isin": "LU2002383896",
-    "currency": "EUR",
-    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2002383896:EUR"
   },
   {
     "bank": "pippe",
