@@ -48,10 +48,15 @@ st.caption(f'Lista di osservazione · {bank_labels} · {len(assets)} titoli')
 st.info('Quantità convenzionale: 1 per titolo. Il cruscotto confronta prezzi e variazioni; non calcola il valore del patrimonio. Le variazioni dei prezzi non includono cedole o distribuzioni.')
 with st.sidebar:
     st.header('Periodo e filtri')
-    start = st.date_input('Data di confronto', date(date.today().year, 1, 1), max_value=date.today())
-    end = st.date_input('Data finale', date.today(), min_value=start, max_value=date.today())
+    today = date.today()
+    with st.form('quote_period'):
+        start = st.date_input('Data di confronto', date(today.year, 1, 1), max_value=today, key='quote_start')
+        end = st.date_input('Data finale', today, max_value=today, key='quote_end')
+        update = st.form_submit_button('Aggiorna quotazioni', type='primary', width='stretch')
     banks = st.multiselect('Banche', list(BANKS), default=list(BANKS))
-    update = st.button('Aggiorna quotazioni', type='primary', width='stretch')
+    if start > end:
+        st.error('La data finale deve essere uguale o successiva alla data di confronto.')
+        update = False
     st.caption('Il prezzo iniziale è l’ultima quotazione disponibile entro la data di confronto. Ogni prezzo riporta la propria data.')
     editing = st.toggle('Modifica anagrafica')
     st.subheader('Anagrafica sul PC')
