@@ -76,11 +76,11 @@
     "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0391944815:EUR"
   },
   {
-    "name": "MS Global Brands",
+    "name": "BGF Continental European Flexible E2 EUR",
     "bank": "IG",
-    "isin": "LU0119620416",
-    "currency": "USD",
-    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0119620416:USD"
+    "isin": "LU0224105980",
+    "currency": "EUR",
+    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0224105980:EUR"
   },
   {
     "name": "Lux Im Pictet Asian Equities",
@@ -97,6 +97,38 @@
     "ticker": "0P000069DB.F",
     "currency": "EUR",
     "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0255290578:EUR"
+  },
+  {
+    "bank": "IG",
+    "currency": "EUR",
+    "name": "WisdomTree Physical Palladium",
+    "isin": "JE00B1VS3002",
+    "ticker": "PHPD.MI",
+    "url": "https://www.borsaitaliana.it/borsa/etc-etn/scheda/JE00B1VS3002-ETFP.html?lang=it"
+  },
+  {
+    "bank": "IG",
+    "currency": "EUR",
+    "name": "Xtrackers MSCI World Value UCITS ETF 1C",
+    "isin": "IE00BL25JM42",
+    "ticker": "XDEV.MI",
+    "url": "https://www.borsaitaliana.it/borsa/etf/scheda/IE00BL25JM42-ETFP.html?lang=it"
+  },
+  {
+    "bank": "IG",
+    "currency": "EUR",
+    "name": "Vanguard FTSE Developed Europe UCITS ETF (EUR)",
+    "isin": "IE00B945VV12",
+    "ticker": "VEUR.MI",
+    "url": "https://www.borsaitaliana.it/borsa/etf/scheda/IE00B945VV12-ETFP.html?lang=it"
+  },
+  {
+    "bank": "IG",
+    "currency": "EUR",
+    "name": "Vanguard LifeStrategy 60% Equity UCITS ETF EUR Acc",
+    "isin": "IE00BMVB5P51",
+    "ticker": "VNGA60.MI",
+    "url": "https://www.borsaitaliana.it/borsa/etf/scheda/IE00BMVB5P51-ETFP.html?lang=it"
   },
   {
     "name": "SCHRODERS STRAT CREDIT",
